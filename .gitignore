@@ -1,0 +1,36 @@
+# Entorno y credenciales
+.env
+.env.*
+!.env.example
+credentials.json
+token_drive.json
+utilidades/token_drive.json
+**/token_drive.json
+
+# PDFs de entrada y resultados de cada corrida
+papers/*
+!papers/.gitkeep
+resultados/*
+!resultados/.gitkeep
+_respaldo_estructura_antigua/
+
+# Python: caché y compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs y editores
+.vscode/
+.idea/
+.DS_Store
